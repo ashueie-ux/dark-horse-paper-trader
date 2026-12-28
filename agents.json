@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:59:11Z",
+ "updated": "2026-12-28T13:59:13Z",
  "agents": {
   "data": {
    "state": "done",
@@ -48,6 +48,12 @@
    "message": "13 checked, 4 flagged",
    "started": "2026-12-28T13:56:43Z",
    "finished": "2026-12-28T13:59:11Z"
+  },
+  "reporter": {
+   "state": "working",
+   "message": "Updating the dashboard and email",
+   "started": "2026-12-28T13:59:13Z",
+   "finished": null
   }
  },
  "log": [
@@ -146,6 +152,12 @@
    "agent": "news",
    "event": "done",
    "message": "13 checked, 4 flagged"
+  },
+  {
+   "t": "2026-12-28T13:59:13Z",
+   "agent": "reporter",
+   "event": "start",
+   "message": "Updating the dashboard and email"
   }
  ]
 }
