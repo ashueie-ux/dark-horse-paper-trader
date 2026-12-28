@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:56:43Z",
+ "updated": "2026-12-28T13:59:11Z",
  "agents": {
   "data": {
    "state": "done",
@@ -44,10 +44,10 @@
    "finished": "2026-12-28T13:56:34Z"
   },
   "news": {
-   "state": "working",
-   "message": "Reading news on 13 planned buys",
+   "state": "done",
+   "message": "13 checked, 4 flagged",
    "started": "2026-12-28T13:56:43Z",
-   "finished": null
+   "finished": "2026-12-28T13:59:11Z"
   }
  },
  "log": [
@@ -140,6 +140,12 @@
    "agent": "news",
    "event": "start",
    "message": "Reading news on 13 planned buys"
+  },
+  {
+   "t": "2026-12-28T13:59:11Z",
+   "agent": "news",
+   "event": "done",
+   "message": "13 checked, 4 flagged"
   }
  ]
 }
