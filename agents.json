@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-28T13:55:20Z",
+ "updated": "2026-12-28T13:55:23Z",
  "agents": {
   "data": {
    "state": "done",
    "message": "2,664 stocks priced for 2026-12-28, 1,010 sessions of history",
    "started": "2026-12-28T13:55:04Z",
    "finished": "2026-12-28T13:55:20Z"
+  },
+  "actions": {
+   "state": "working",
+   "message": "Checking splits, bonuses and jumps",
+   "started": "2026-12-28T13:55:23Z",
+   "finished": null
   }
  },
  "log": [
@@ -20,6 +26,12 @@
    "agent": "data",
    "event": "done",
    "message": "2,664 stocks priced for 2026-12-28, 1,010 sessions of history"
+  },
+  {
+   "t": "2026-12-28T13:55:23Z",
+   "agent": "actions",
+   "event": "start",
+   "message": "Checking splits, bonuses and jumps"
   }
  ]
 }
