@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:56:29Z",
+ "updated": "2026-12-28T13:56:31Z",
  "agents": {
   "data": {
    "state": "done",
@@ -36,6 +36,12 @@
    "message": "0 warnings. Buying is on",
    "started": "2026-12-28T13:56:27Z",
    "finished": "2026-12-28T13:56:29Z"
+  },
+  "planner": {
+   "state": "working",
+   "message": "Writing the next orders",
+   "started": "2026-12-28T13:56:31Z",
+   "finished": null
   }
  },
  "log": [
@@ -110,6 +116,12 @@
    "agent": "risk",
    "event": "done",
    "message": "0 warnings. Buying is on"
+  },
+  {
+   "t": "2026-12-28T13:56:31Z",
+   "agent": "planner",
+   "event": "start",
+   "message": "Writing the next orders"
   }
  ]
 }
