@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:56:20Z",
+ "updated": "2026-12-28T13:56:22Z",
  "agents": {
   "data": {
    "state": "done",
@@ -24,6 +24,12 @@
    "message": "1 strong highs, 24 pullbacks, 1 retests on 2026-12-28",
    "started": "2026-12-28T13:56:18Z",
    "finished": "2026-12-28T13:56:20Z"
+  },
+  "trader": {
+   "state": "working",
+   "message": "Booking fills for 0 session(s)",
+   "started": "2026-12-28T13:56:22Z",
+   "finished": null
   }
  },
  "log": [
@@ -74,6 +80,12 @@
    "agent": "signals",
    "event": "done",
    "message": "1 strong highs, 24 pullbacks, 1 retests on 2026-12-28"
+  },
+  {
+   "t": "2026-12-28T13:56:22Z",
+   "agent": "trader",
+   "event": "start",
+   "message": "Booking fills for 0 session(s)"
   }
  ]
 }
