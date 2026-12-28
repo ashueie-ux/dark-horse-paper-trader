@@ -1,0 +1,19 @@
+{
+ "updated": "2026-12-28T13:55:04Z",
+ "agents": {
+  "data": {
+   "state": "working",
+   "message": "Downloading NSE price files",
+   "started": "2026-12-28T13:55:04Z",
+   "finished": null
+  }
+ },
+ "log": [
+  {
+   "t": "2026-12-28T13:55:04Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
+  }
+ ]
+}
