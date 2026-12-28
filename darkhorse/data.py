@@ -332,6 +332,24 @@ def nse_actions(day):
     return [(sym, ex, float(np.prod(list(e.values()))), " and ".join(sorted(e))) for (sym, ex), e in sorted(found.items())]
 
 
+def notices(symbols, days):
+    """Company announcements in NSE's daily files, as (symbol, file date, text). Routine trading-window and duplicate lines are left out."""
+    out, want = {}, set(symbols)
+    for day in days:
+        raw = get(f"{NSE}/archives/equities/bhavcopy/pr/PR{day:%d%m%y}.zip")
+        if not raw:
+            continue
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            name = next((n for n in z.namelist() if n.lower().startswith("an")), None)
+            lines = z.read(name).decode("latin1").splitlines() if name else []
+        for line in lines:
+            head, _, text = line.partition(" : ")
+            sym = head.split()[-1] if head.split() else ""
+            if sym in want and "Trading Window" not in text and "-XBRL" not in text:
+                out.setdefault((sym, text.strip()[:400]), day)
+    return [(s, str(d), t) for (s, t), d in sorted(out.items(), key=lambda i: (i[0][0], i[1]))]
+
+
 def mark_unexplained(gaps):
     """Record jumps in stocks no book holds. NSE price bands make an opening jump this large almost always a demerger or similar, so the series is smoothed."""
     if gaps:

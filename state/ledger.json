@@ -1,0 +1,463 @@
+{
+ "last": "2026-12-28",
+ "books": {
+  "T": {
+   "id": "T",
+   "lag": 2,
+   "fee": 0.004,
+   "capital": 1000000,
+   "equity": 1000000,
+   "cash": 1000000,
+   "peak": 1000000,
+   "max_drawdown": 0.0,
+   "start_after": "2026-12-28",
+   "sleeves": {
+    "A1": {
+     "cash": 32500.0,
+     "nav": 32500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "A2": {
+     "cash": 17500.0,
+     "nav": 17500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "B1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "C1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "D1": {
+     "cash": 37500.0,
+     "nav": 37500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "E1": {
+     "cash": 5000.0,
+     "nav": 5000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "E2": {
+     "cash": 85000.0,
+     "nav": 85000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "F1": {
+     "cash": 22500.0,
+     "nav": 22500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "F2": {
+     "cash": 57500.0,
+     "nav": 57500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "G1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "H1": {
+     "cash": 37500.0,
+     "nav": 37500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "H2": {
+     "cash": 12500.0,
+     "nav": 12500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "I1": {
+     "cash": 27500.0,
+     "nav": 27500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "I2": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "J1": {
+     "cash": 35000.0,
+     "nav": 35000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "K1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "L1": {
+     "cash": 30000.0,
+     "nav": 30000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "L2": {
+     "cash": 12500.0,
+     "nav": 12500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "M1": {
+     "cash": 47500.0,
+     "nav": 47500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "M2": {
+     "cash": 5000.0,
+     "nav": 5000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "M3": {
+     "cash": 5000.0,
+     "nav": 5000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "N1": {
+     "cash": 40000.0,
+     "nav": 40000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "O1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "P1": {
+     "cash": 25000.0,
+     "nav": 25000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "Q1": {
+     "cash": 30000.0,
+     "nav": 30000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "Q2": {
+     "cash": 17500.0,
+     "nav": 17500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "R1": {
+     "cash": 47500.0,
+     "nav": 47500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "S1": {
+     "cash": 55000.0,
+     "nav": 55000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "T1": {
+     "cash": 22500.0,
+     "nav": 22500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "T2": {
+     "cash": 52500.0,
+     "nav": 52500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "U1": {
+     "cash": 37500.0,
+     "nav": 37500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "U2": {
+     "cash": 52500.0,
+     "nav": 52500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "V1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "V2": {
+     "cash": 5000.0,
+     "nav": 5000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "W1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "X1": {
+     "cash": 25000.0,
+     "nav": 25000.0,
+     "positions": {},
+     "sold": {}
+    }
+   }
+  },
+  "N": {
+   "id": "N",
+   "lag": 1,
+   "fee": 0.002,
+   "capital": 1000000,
+   "equity": 1000000,
+   "cash": 1000000,
+   "peak": 1000000,
+   "max_drawdown": 0.0,
+   "start_after": "2026-12-28",
+   "sleeves": {
+    "A1": {
+     "cash": 32500.0,
+     "nav": 32500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "A2": {
+     "cash": 17500.0,
+     "nav": 17500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "B1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "C1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "D1": {
+     "cash": 37500.0,
+     "nav": 37500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "E1": {
+     "cash": 5000.0,
+     "nav": 5000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "E2": {
+     "cash": 85000.0,
+     "nav": 85000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "F1": {
+     "cash": 22500.0,
+     "nav": 22500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "F2": {
+     "cash": 57500.0,
+     "nav": 57500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "G1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "H1": {
+     "cash": 37500.0,
+     "nav": 37500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "H2": {
+     "cash": 12500.0,
+     "nav": 12500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "I1": {
+     "cash": 27500.0,
+     "nav": 27500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "I2": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "J1": {
+     "cash": 35000.0,
+     "nav": 35000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "K1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "L1": {
+     "cash": 30000.0,
+     "nav": 30000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "L2": {
+     "cash": 12500.0,
+     "nav": 12500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "M1": {
+     "cash": 47500.0,
+     "nav": 47500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "M2": {
+     "cash": 5000.0,
+     "nav": 5000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "M3": {
+     "cash": 5000.0,
+     "nav": 5000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "N1": {
+     "cash": 40000.0,
+     "nav": 40000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "O1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "P1": {
+     "cash": 25000.0,
+     "nav": 25000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "Q1": {
+     "cash": 30000.0,
+     "nav": 30000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "Q2": {
+     "cash": 17500.0,
+     "nav": 17500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "R1": {
+     "cash": 47500.0,
+     "nav": 47500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "S1": {
+     "cash": 55000.0,
+     "nav": 55000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "T1": {
+     "cash": 22500.0,
+     "nav": 22500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "T2": {
+     "cash": 52500.0,
+     "nav": 52500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "U1": {
+     "cash": 37500.0,
+     "nav": 37500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "U2": {
+     "cash": 52500.0,
+     "nav": 52500.0,
+     "positions": {},
+     "sold": {}
+    },
+    "V1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "V2": {
+     "cash": 5000.0,
+     "nav": 5000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "W1": {
+     "cash": 15000.0,
+     "nav": 15000.0,
+     "positions": {},
+     "sold": {}
+    },
+    "X1": {
+     "cash": 25000.0,
+     "nav": 25000.0,
+     "positions": {},
+     "sold": {}
+    }
+   }
+  }
+ }
+}

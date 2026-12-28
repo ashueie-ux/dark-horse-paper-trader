@@ -1,0 +1,324 @@
+{
+ "as_of": "2026-12-28",
+ "for": "2026-12-29",
+ "books": {
+  "T": {
+   "sell": [],
+   "buy": [
+    {
+     "rule": "B1",
+     "symbol": "SHREEJISPG",
+     "qty": 8,
+     "close": 844.5,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "B1",
+     "symbol": "TIMETECHNO",
+     "qty": 36,
+     "close": 206.03,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "D1",
+     "symbol": "SHREEJISPG",
+     "qty": 16,
+     "close": 844.5,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "F1",
+     "symbol": "LUMAXTECH",
+     "qty": 3,
+     "close": 2719.0,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "F1",
+     "symbol": "AEGISLOG",
+     "qty": 6,
+     "close": 1543.0,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "F2",
+     "symbol": "LUMAXTECH",
+     "qty": 8,
+     "close": 2719.0,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "H1",
+     "symbol": "SHREEJISPG",
+     "qty": 21,
+     "close": 844.5,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "H2",
+     "symbol": "SHREEJISPG",
+     "qty": 7,
+     "close": 844.5,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "H2",
+     "symbol": "TIMETECHNO",
+     "qty": 28,
+     "close": 206.03,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "J1",
+     "symbol": "SHREEJISPG",
+     "qty": 19,
+     "close": 844.5,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "J1",
+     "symbol": "TIMETECHNO",
+     "qty": 80,
+     "close": 206.03,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "L1",
+     "symbol": "LUMAXTECH",
+     "qty": 5,
+     "close": 2719.0,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "L1",
+     "symbol": "POLYMED",
+     "qty": 7,
+     "close": 1984.7,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "L2",
+     "symbol": "LUMAXTECH",
+     "qty": 2,
+     "close": 2719.0,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "L2",
+     "symbol": "AEGISLOG",
+     "qty": 3,
+     "close": 1543.0,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "O1",
+     "symbol": "LUMAXTECH",
+     "qty": 2,
+     "close": 2719.0,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "O1",
+     "symbol": "POLYMED",
+     "qty": 3,
+     "close": 1984.7,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "T1",
+     "symbol": "AETHER",
+     "qty": 5,
+     "close": 2040.3,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "T2",
+     "symbol": "SHREEJISPG",
+     "qty": 29,
+     "close": 844.5,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "U2",
+     "symbol": "LUMAXTECH",
+     "qty": 9,
+     "close": 2719.0,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "U2",
+     "symbol": "POLYMED",
+     "qty": 12,
+     "close": 1984.7,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "V1",
+     "symbol": "SHREEJISPG",
+     "qty": 8,
+     "close": 844.5,
+     "signal": "2026-12-24"
+    },
+    {
+     "rule": "V2",
+     "symbol": "SHREEJISPG",
+     "qty": 2,
+     "close": 844.5,
+     "signal": "2026-12-24"
+    }
+   ]
+  },
+  "N": {
+   "sell": [],
+   "buy": [
+    {
+     "rule": "B1",
+     "symbol": "ANANDRATHI",
+     "qty": 3,
+     "close": 2482.7,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "B1",
+     "symbol": "COFORGE",
+     "qty": 3,
+     "close": 2222.0,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "D1",
+     "symbol": "DIACABS",
+     "qty": 34,
+     "close": 401.45,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "D1",
+     "symbol": "COFORGE",
+     "qty": 6,
+     "close": 2222.0,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "F1",
+     "symbol": "BELRISE",
+     "qty": 32,
+     "close": 289.56,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "H1",
+     "symbol": "DIACABS",
+     "qty": 44,
+     "close": 401.45,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "H1",
+     "symbol": "COFORGE",
+     "qty": 8,
+     "close": 2222.0,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "H2",
+     "symbol": "ANANDRATHI",
+     "qty": 2,
+     "close": 2482.7,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "H2",
+     "symbol": "TITAN",
+     "qty": 1,
+     "close": 4791.9,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "J1",
+     "symbol": "KOTAKBANK",
+     "qty": 32,
+     "close": 516.75,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "J1",
+     "symbol": "INDHOTEL",
+     "qty": 18,
+     "close": 900.25,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "L1",
+     "symbol": "BELRISE",
+     "qty": 49,
+     "close": 289.56,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "O1",
+     "symbol": "BELRISE",
+     "qty": 24,
+     "close": 289.56,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "T1",
+     "symbol": "LUMAXTECH",
+     "qty": 3,
+     "close": 2719.0,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "T2",
+     "symbol": "DIACABS",
+     "qty": 61,
+     "close": 401.45,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "T2",
+     "symbol": "ANANDRATHI",
+     "qty": 10,
+     "close": 2482.7,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "U2",
+     "symbol": "BELRISE",
+     "qty": 85,
+     "close": 289.56,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "V1",
+     "symbol": "DIACABS",
+     "qty": 17,
+     "close": 401.45,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "V1",
+     "symbol": "COFORGE",
+     "qty": 3,
+     "close": 2222.0,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "V2",
+     "symbol": "DIACABS",
+     "qty": 5,
+     "close": 401.45,
+     "signal": "2026-12-28"
+    },
+    {
+     "rule": "V2",
+     "symbol": "COFORGE",
+     "qty": 1,
+     "close": 2222.0,
+     "signal": "2026-12-28"
+    }
+   ]
+  }
+ }
+}

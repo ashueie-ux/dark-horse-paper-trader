@@ -3,6 +3,7 @@
   python3 -m darkhorse.run fetch                   data and corporate-action agents; lists what needs a decision
   python3 -m darkhorse.run mark-gap SYM DAY KIND   record a jump in a held stock as "demerger" or "real"
   python3 -m darkhorse.run close                   regime, signal, trader, risk and planner agents
+  python3 -m darkhorse.run notices                 NSE announcements of the last ten sessions for the planned buys
   python3 -m darkhorse.run news SYM FLAG NOTE URL  record a news flag (clear, caution or avoid) on a planned buy
   python3 -m darkhorse.run report                  reporter agent: dashboard and evening email
   python3 -m darkhorse.run live [FILE]             price watch: today's live prices; FILE holds quotes from the NSE or Groww tools
@@ -248,6 +249,15 @@ def setups(m, base, t):
     return sorted((x for x in out.values() if x["setups"]), key=lambda x: (-len(x["rules"]), -x["return_6m"]))
 
 
+def notices():
+    """NSE announcements of the last ten sessions for every planned buy."""
+    names = sorted({o["symbol"] for v in read(STATE / "plan.json")["books"].values() for o in v["buy"]})
+    found = D.notices(names, D.sessions()[-10:])
+    for s in names:
+        print(f"== {s}")
+        print("\n".join(f"{d}: {t}" for x, d, t in found if x == s) or "no announcements")
+
+
 def news(symbol, flag, text, source):
     plan = read(STATE / "plan.json")
     if flag not in ("clear", "caution", "avoid") or symbol not in {o["symbol"] for v in plan["books"].values() for o in v["buy"]}:
@@ -335,7 +345,7 @@ def verify():
     print(f"VERIFY OK: {eq.date.nunique()} sessions replayed. Values, holdings and trade counts match.")
 
 
-COMMANDS = {"fetch": fetch, "close": close, "report": report.evening, "weekly": report.weekly, "verify": verify, "review": review.show, "live": live, "news": news,
+COMMANDS = {"fetch": fetch, "close": close, "report": report.evening, "weekly": report.weekly, "verify": verify, "review": review.show, "live": live, "news": news, "notices": notices,
             "mark-gap": mark_gap, "incident": incident, "dashboard": report.dashboard,
             "challenger": lambda *a: review.add_challenger(*a, str(now_ist().date())), "retire": lambda *a: review.retire(*a, str(now_ist().date())),
             "add-agent": lambda *a: review.add_agent(*a, str(now_ist().date()))}
