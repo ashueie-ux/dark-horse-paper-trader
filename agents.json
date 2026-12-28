@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:55:59Z",
+ "updated": "2026-12-28T13:56:12Z",
  "agents": {
   "data": {
    "state": "done",
@@ -12,6 +12,12 @@
    "message": "566 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks",
    "started": "2026-12-28T13:55:23Z",
    "finished": "2026-12-28T13:55:59Z"
+  },
+  "regime": {
+   "state": "working",
+   "message": "Measuring breadth and trend",
+   "started": "2026-12-28T13:56:12Z",
+   "finished": null
   }
  },
  "log": [
@@ -38,6 +44,12 @@
    "agent": "actions",
    "event": "done",
    "message": "566 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2026-12-28T13:56:12Z",
+   "agent": "regime",
+   "event": "start",
+   "message": "Measuring breadth and trend"
   }
  ]
 }
