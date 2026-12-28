@@ -1,0 +1,14 @@
+[
+ {"id": "data", "name": "Data", "job": "evening", "kind": "code", "does": "Downloads NSE's official price file and refuses to go on if it looks incomplete"},
+ {"id": "actions", "name": "Corporate actions", "job": "evening", "kind": "code", "does": "Finds splits, bonuses and unexplained price jumps"},
+ {"id": "regime", "name": "Market regime", "job": "evening", "kind": "code", "does": "Measures breadth and trend, and opens or closes each rule's gate"},
+ {"id": "signals", "name": "Signal", "job": "evening", "kind": "code", "does": "Searches the top 500 stocks for the three setups and ranks them for 36 rules"},
+ {"id": "trader", "name": "Paper trader", "job": "evening", "kind": "code", "does": "Books paper fills at NSE's official opening price"},
+ {"id": "risk", "name": "Risk", "job": "evening", "kind": "code", "does": "Checks the limits and can switch buying off"},
+ {"id": "planner", "name": "Planner", "job": "evening", "kind": "code", "does": "Writes the paper orders for the next opening"},
+ {"id": "news", "name": "News", "job": "evening", "kind": "claude", "does": "Reads the news on planned buys and flags trouble. Its flags are recorded and tested, they do not block trades"},
+ {"id": "reporter", "name": "Reporter", "job": "evening", "kind": "code", "does": "Updates this dashboard and writes the email"},
+ {"id": "watch", "name": "Price watch", "job": "watch", "kind": "claude", "does": "Reads live prices during market hours and compares the opening with the plan"},
+ {"id": "auditor", "name": "Auditor", "job": "audit", "kind": "claude", "does": "Rebuilds the whole ledger from raw prices and looks for errors"},
+ {"id": "improver", "name": "Improver", "job": "improve", "kind": "claude", "does": "Fixes faults, tests new rule versions beside the original and creates new agents when a problem keeps coming back"}
+]

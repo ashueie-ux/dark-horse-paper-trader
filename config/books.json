@@ -1,0 +1,12 @@
+{
+  "capital": 1000000,
+  "start_after": "2026-12-28",
+  "history_from": "2022-12-01",
+  "default": "T",
+  "books": [
+    {"id": "T", "role": "default", "label": "Tested", "lag": 2, "fee": 0.004, "overrides": {}, "created": "2026-12-28",
+     "why": "Exactly what the backtest's 83 windows used: orders fill two openings after the signal, at 0.40% a side"},
+    {"id": "N", "role": "comparison", "label": "Next open", "lag": 1, "fee": 0.002, "overrides": {}, "created": "2026-12-28",
+     "why": "The same rules filled at the next opening, at 0.20% a side"}
+  ]
+}
