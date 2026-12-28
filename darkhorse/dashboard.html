@@ -75,7 +75,7 @@ details{margin-top:14px}summary{cursor:pointer;font-weight:600;min-height:44px;d
 <section class="band" id="alerts" hidden></section>
 <section class="band two">
  <div><h2>Growth of ₹100</h2><div class="legend" id="legend"></div><div id="chart"></div><details><summary>Show as a table</summary><div class="scroll" id="curve"></div></details></div>
- <div><h2>The two books</h2><div class="scroll" id="books"></div><p class="mute" id="why"></p></div>
+ <div><h2 id="bh">The two books</h2><div class="scroll" id="books"></div><p class="mute" id="why"></p></div>
 </section>
 <section class="band alt"><h2 id="oh"></h2><p class="mute">Paper orders for the Tested book. Share counts are set at the official opening price.</p><div class="scroll" id="orders"></div></section>
 <section class="band two">
@@ -171,7 +171,7 @@ if (!D.dates.length) { document.querySelector("#chart + details").hidden = true;
 grid("curve", [["Date", r => day(r.d)], ...series.map(s => [s.n, r => s.v[r.i] == null ? "–" : s.v[r.i].toFixed(1), 1])], X.map((d, i) => ({d, i})).reverse(), "");
 const facts = [["Value", b => inr(b.equity)], ["Return", b => pct(b.return)], ["Worst fall", b => pct(b.worst_fall, 0)], ["Stocks held", b => b.holdings.length], ["Cash", b => inr(b.cash)], ["Closed trades", b => b.closed], ["Winners", b => pct(b.win_rate, 0)], ["Average win / loss", b => b.closed ? pct(b.avg_win) + " / " + pct(b.avg_loss) : "–"]];
 { const t = el("table"), h = el("tr"); h.append(el("th")); live.forEach(b => h.append(el("th", b.label, "n"))); t.append(h); facts.forEach(([k, f]) => { const r = el("tr"); r.append(el("td", k, "mute")); live.forEach(b => r.append(el("td", f(b), "n"))); t.append(r); }); $("books").append(t); }
-$("why").textContent = live.map(b => `${b.label}: ${b.why}.`).join(" "); document.querySelectorAll("h2")[1].textContent = live.length > 2 ? "The books" : "The two books";
+$("why").textContent = live.map(b => `${b.label}: ${b.why}.`).join(" "); $("bh").textContent = live.length > 2 ? "The books" : "The two books";
 $("oh").textContent = D.plan_for ? `Orders for ${day(D.plan_for)}` : "Next orders";
 grid("orders", [["", r => pair(r.side)], ["Stock", r => r.symbol], ["Shares", r => num(r.qty), 1], ["Last close", r => num(r.close), 1], ["Worth", r => inr(r.qty * r.close), 1], ["Rules", r => r.rules.join(", ")], ["Reason or news", r => r.reason || (r.news ? pair({clear: "Nothing worrying", caution: "Caution", avoid: "Avoid"}[r.news.flag], r.news.note) : "Not checked yet")]], D.orders, "No paper orders for the next opening.");
 D.rules.forEach(r => { const g = D.market.gates[r.id], d = el("div", r.id, "gate g" + g); d.append(el("small", pct(r.weight, 0))); d.title = `${r.id}: ${r.setup}. ${r.index} against its ${r.fast || ""} averages. Buys above ${r.breadth}% breadth. Up to ${r.slots} stocks, ${r.trail}% trailing stop, exit below the ${r.exit}-day average.`.replace(" against its  averages", " trend"); $("gates").append(d); });
