@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:59:15Z",
+ "updated": "2026-12-29T04:11:44Z",
  "agents": {
   "data": {
    "state": "done",
@@ -54,6 +54,12 @@
    "message": "Dashboard updated, email ready: 6 buys, 0 sales",
    "started": "2026-12-28T13:59:13Z",
    "finished": "2026-12-28T13:59:15Z"
+  },
+  "watch": {
+   "state": "working",
+   "message": "Reading live prices",
+   "started": "2026-12-29T04:11:44Z",
+   "finished": null
   }
  },
  "log": [
@@ -164,6 +170,12 @@
    "agent": "reporter",
    "event": "done",
    "message": "Dashboard updated, email ready: 6 buys, 0 sales"
+  },
+  {
+   "t": "2026-12-29T04:11:44Z",
+   "agent": "watch",
+   "event": "start",
+   "message": "Reading live prices"
   }
  ]
 }
