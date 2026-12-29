@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:57:09Z",
+ "updated": "2026-12-29T13:57:11Z",
  "agents": {
   "data": {
    "state": "done",
@@ -50,10 +50,10 @@
    "finished": "2026-12-29T13:57:09Z"
   },
   "reporter": {
-   "state": "done",
-   "message": "Dashboard updated, email ready: 6 buys, 0 sales",
-   "started": "2026-12-28T13:59:13Z",
-   "finished": "2026-12-28T13:59:15Z"
+   "state": "working",
+   "message": "Updating the dashboard and email",
+   "started": "2026-12-29T13:57:11Z",
+   "finished": null
   },
   "watch": {
    "state": "done",
@@ -302,6 +302,12 @@
    "agent": "news",
    "event": "done",
    "message": "2 checked, 0 flagged"
+  },
+  {
+   "t": "2026-12-29T13:57:11Z",
+   "agent": "reporter",
+   "event": "start",
+   "message": "Updating the dashboard and email"
   }
  ]
 }
