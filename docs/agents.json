@@ -1,59 +1,59 @@
 {
- "updated": "2026-12-29T09:12:48Z",
+ "updated": "2026-12-29T13:57:13Z",
  "agents": {
   "data": {
    "state": "done",
-   "message": "2,664 stocks priced for 2026-12-28, 1,010 sessions of history",
-   "started": "2026-12-28T13:55:04Z",
-   "finished": "2026-12-28T13:55:20Z"
+   "message": "2,653 stocks priced for 2026-12-29, 1,011 sessions of history",
+   "started": "2026-12-29T13:53:58Z",
+   "finished": "2026-12-29T13:55:14Z"
   },
   "actions": {
    "state": "done",
    "message": "566 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks",
-   "started": "2026-12-28T13:55:23Z",
-   "finished": "2026-12-28T13:55:59Z"
+   "started": "2026-12-29T13:55:16Z",
+   "finished": "2026-12-29T13:55:56Z"
   },
   "regime": {
    "state": "done",
    "message": "Breadth 41%. 15 of 36 rules may buy, 15 hold, 6 sell out",
-   "started": "2026-12-28T13:56:12Z",
-   "finished": "2026-12-28T13:56:16Z"
+   "started": "2026-12-29T13:56:09Z",
+   "finished": "2026-12-29T13:56:14Z"
   },
   "signals": {
    "state": "done",
-   "message": "1 strong highs, 24 pullbacks, 1 retests on 2026-12-28",
-   "started": "2026-12-28T13:56:18Z",
-   "finished": "2026-12-28T13:56:20Z"
+   "message": "0 strong highs, 14 pullbacks, 0 retests on 2026-12-29",
+   "started": "2026-12-29T13:56:16Z",
+   "finished": "2026-12-29T13:56:18Z"
   },
   "trader": {
    "state": "done",
-   "message": "No new session to book",
-   "started": "2026-12-28T13:56:22Z",
-   "finished": "2026-12-28T13:56:24Z"
+   "message": "44 buys and 0 sales booked",
+   "started": "2026-12-29T13:56:20Z",
+   "finished": "2026-12-29T13:56:22Z"
   },
   "risk": {
    "state": "done",
    "message": "0 warnings. Buying is on",
-   "started": "2026-12-28T13:56:27Z",
-   "finished": "2026-12-28T13:56:29Z"
+   "started": "2026-12-29T13:56:24Z",
+   "finished": "2026-12-29T13:56:26Z"
   },
   "planner": {
    "state": "done",
-   "message": "For 2026-12-29: buy 6 stocks, sell 0, in the Tested book",
-   "started": "2026-12-28T13:56:31Z",
-   "finished": "2026-12-28T13:56:34Z"
+   "message": "For 2026-12-30: buy 2 stocks, sell 0, in the Tested book",
+   "started": "2026-12-29T13:56:28Z",
+   "finished": "2026-12-29T13:56:30Z"
   },
   "news": {
    "state": "done",
-   "message": "13 checked, 4 flagged",
-   "started": "2026-12-28T13:56:43Z",
-   "finished": "2026-12-28T13:59:11Z"
+   "message": "2 checked, 0 flagged",
+   "started": "2026-12-29T13:56:35Z",
+   "finished": "2026-12-29T13:57:09Z"
   },
   "reporter": {
    "state": "done",
-   "message": "Dashboard updated, email ready: 6 buys, 0 sales",
-   "started": "2026-12-28T13:59:13Z",
-   "finished": "2026-12-28T13:59:15Z"
+   "message": "Dashboard updated, email ready: 2 buys, 0 sales",
+   "started": "2026-12-29T13:57:11Z",
+   "finished": "2026-12-29T13:57:13Z"
   },
   "watch": {
    "state": "done",
@@ -206,6 +206,114 @@
    "agent": "watch",
    "event": "done",
    "message": "13 of 13 prices, 12 stocks opened within 1% of the last close, SHREEJISPG opened 7.7% lower"
+  },
+  {
+   "t": "2026-12-29T13:53:58Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
+  },
+  {
+   "t": "2026-12-29T13:55:14Z",
+   "agent": "data",
+   "event": "done",
+   "message": "2,653 stocks priced for 2026-12-29, 1,011 sessions of history"
+  },
+  {
+   "t": "2026-12-29T13:55:16Z",
+   "agent": "actions",
+   "event": "start",
+   "message": "Checking splits, bonuses and jumps"
+  },
+  {
+   "t": "2026-12-29T13:55:56Z",
+   "agent": "actions",
+   "event": "done",
+   "message": "566 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2026-12-29T13:56:09Z",
+   "agent": "regime",
+   "event": "start",
+   "message": "Measuring breadth and trend"
+  },
+  {
+   "t": "2026-12-29T13:56:14Z",
+   "agent": "regime",
+   "event": "done",
+   "message": "Breadth 41%. 15 of 36 rules may buy, 15 hold, 6 sell out"
+  },
+  {
+   "t": "2026-12-29T13:56:16Z",
+   "agent": "signals",
+   "event": "start",
+   "message": "Searching the top 500 stocks"
+  },
+  {
+   "t": "2026-12-29T13:56:18Z",
+   "agent": "signals",
+   "event": "done",
+   "message": "0 strong highs, 14 pullbacks, 0 retests on 2026-12-29"
+  },
+  {
+   "t": "2026-12-29T13:56:20Z",
+   "agent": "trader",
+   "event": "start",
+   "message": "Booking fills for 1 session(s)"
+  },
+  {
+   "t": "2026-12-29T13:56:22Z",
+   "agent": "trader",
+   "event": "done",
+   "message": "44 buys and 0 sales booked"
+  },
+  {
+   "t": "2026-12-29T13:56:24Z",
+   "agent": "risk",
+   "event": "start",
+   "message": "Checking limits"
+  },
+  {
+   "t": "2026-12-29T13:56:26Z",
+   "agent": "risk",
+   "event": "done",
+   "message": "0 warnings. Buying is on"
+  },
+  {
+   "t": "2026-12-29T13:56:28Z",
+   "agent": "planner",
+   "event": "start",
+   "message": "Writing the next orders"
+  },
+  {
+   "t": "2026-12-29T13:56:30Z",
+   "agent": "planner",
+   "event": "done",
+   "message": "For 2026-12-30: buy 2 stocks, sell 0, in the Tested book"
+  },
+  {
+   "t": "2026-12-29T13:56:35Z",
+   "agent": "news",
+   "event": "start",
+   "message": "Reading news on 2 planned buys"
+  },
+  {
+   "t": "2026-12-29T13:57:09Z",
+   "agent": "news",
+   "event": "done",
+   "message": "2 checked, 0 flagged"
+  },
+  {
+   "t": "2026-12-29T13:57:11Z",
+   "agent": "reporter",
+   "event": "start",
+   "message": "Updating the dashboard and email"
+  },
+  {
+   "t": "2026-12-29T13:57:13Z",
+   "agent": "reporter",
+   "event": "done",
+   "message": "Dashboard updated, email ready: 2 buys, 0 sales"
   }
  ]
 }

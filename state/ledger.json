@@ -1,15 +1,15 @@
 {
- "last": "2026-12-28",
+ "last": "2026-12-29",
  "books": {
   "T": {
    "id": "T",
    "lag": 2,
    "fee": 0.004,
    "capital": 1000000,
-   "equity": 1000000,
-   "cash": 1000000,
+   "equity": 998174.8182,
+   "cash": 729963.7082,
    "peak": 1000000,
-   "max_drawdown": 0.0,
+   "max_drawdown": 0.0018251818000000197,
    "start_after": "2026-12-28",
    "sleeves": {
     "A1": {
@@ -25,9 +25,32 @@
      "sold": {}
     },
     "B1": {
-     "cash": 15000.0,
-     "nav": 15000.0,
-     "positions": {},
+     "cash": 511.22580000000016,
+     "nav": 14846.515800000001,
+     "positions": {
+      "SHREEJISPG": {
+       "qty": 9,
+       "paid": 7043.1102,
+       "entry": 779.45,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 779.45,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 760.05
+      },
+      "TIMETECHNO": {
+       "qty": 36,
+       "paid": 7445.664,
+       "entry": 206.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 206.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 208.19
+      }
+     },
      "sold": {}
     },
     "C1": {
@@ -37,9 +60,21 @@
      "sold": {}
     },
     "D1": {
-     "cash": 37500.0,
-     "nav": 37500.0,
-     "positions": {},
+     "cash": 24196.3474,
+     "nav": 37117.1974,
+     "positions": {
+      "SHREEJISPG": {
+       "qty": 17,
+       "paid": 13303.652600000001,
+       "entry": 779.45,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 779.45,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 760.05
+      }
+     },
      "sold": {}
     },
     "E1": {
@@ -55,15 +90,50 @@
      "sold": {}
     },
     "F1": {
-     "cash": 22500.0,
-     "nav": 22500.0,
-     "positions": {},
+     "cash": 5018.352000000001,
+     "nav": 22621.752,
+     "positions": {
+      "LUMAXTECH": {
+       "qty": 3,
+       "paid": 8192.64,
+       "entry": 2720.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 2720.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2746.6
+      },
+      "AEGISLOG": {
+       "qty": 6,
+       "paid": 9289.008,
+       "entry": 1542.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 1542.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 1560.6
+      }
+     },
      "sold": {}
     },
     "F2": {
-     "cash": 57500.0,
-     "nav": 57500.0,
-     "positions": {},
+     "cash": 35652.96,
+     "nav": 57625.759999999995,
+     "positions": {
+      "LUMAXTECH": {
+       "qty": 8,
+       "paid": 21847.04,
+       "entry": 2720.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 2720.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2746.6
+      }
+     },
      "sold": {}
     },
     "G1": {
@@ -73,15 +143,50 @@
      "sold": {}
     },
     "H1": {
-     "cash": 37500.0,
-     "nav": 37500.0,
-     "positions": {},
+     "cash": 20283.5084,
+     "nav": 37004.6084,
+     "positions": {
+      "SHREEJISPG": {
+       "qty": 22,
+       "paid": 17216.4916,
+       "entry": 779.45,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 779.45,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 760.05
+      }
+     },
      "sold": {}
     },
     "H2": {
-     "cash": 12500.0,
-     "nav": 12500.0,
-     "positions": {},
+     "cash": 1230.9533999999994,
+     "nav": 12380.623399999997,
+     "positions": {
+      "SHREEJISPG": {
+       "qty": 7,
+       "paid": 5477.9746000000005,
+       "entry": 779.45,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 779.45,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 760.05
+      },
+      "TIMETECHNO": {
+       "qty": 28,
+       "paid": 5791.072,
+       "entry": 206.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 206.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 208.19
+      }
+     },
      "sold": {}
     },
     "I1": {
@@ -97,9 +202,32 @@
      "sold": {}
     },
     "J1": {
-     "cash": 35000.0,
-     "nav": 35000.0,
-     "positions": {},
+     "cash": 2020.1562000000013,
+     "nav": 34636.4062,
+     "positions": {
+      "SHREEJISPG": {
+       "qty": 21,
+       "paid": 16433.9238,
+       "entry": 779.45,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 779.45,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 760.05
+      },
+      "TIMETECHNO": {
+       "qty": 80,
+       "paid": 16545.92,
+       "entry": 206.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 206.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 208.19
+      }
+     },
      "sold": {}
     },
     "K1": {
@@ -109,15 +237,61 @@
      "sold": {}
     },
     "L1": {
-     "cash": 30000.0,
-     "nav": 30000.0,
-     "positions": {},
+     "cash": 2428.7544,
+     "nav": 30035.754399999998,
+     "positions": {
+      "LUMAXTECH": {
+       "qty": 5,
+       "paid": 13654.4,
+       "entry": 2720.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 2720.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2746.6
+      },
+      "POLYMED": {
+       "qty": 7,
+       "paid": 13916.8456,
+       "entry": 1980.2,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 1980.2,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 1982.0
+      }
+     },
      "sold": {}
     },
     "L2": {
-     "cash": 12500.0,
-     "nav": 12500.0,
-     "positions": {},
+     "cash": 2393.736,
+     "nav": 12568.736,
+     "positions": {
+      "LUMAXTECH": {
+       "qty": 2,
+       "paid": 5461.76,
+       "entry": 2720.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 2720.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2746.6
+      },
+      "AEGISLOG": {
+       "qty": 3,
+       "paid": 4644.504,
+       "entry": 1542.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 1542.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 1560.6
+      }
+     },
      "sold": {}
     },
     "M1": {
@@ -145,9 +319,32 @@
      "sold": {}
     },
     "O1": {
-     "cash": 15000.0,
-     "nav": 15000.0,
-     "positions": {},
+     "cash": 3573.8776,
+     "nav": 15013.0776,
+     "positions": {
+      "LUMAXTECH": {
+       "qty": 2,
+       "paid": 5461.76,
+       "entry": 2720.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 2720.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2746.6
+      },
+      "POLYMED": {
+       "qty": 3,
+       "paid": 5964.3624,
+       "entry": 1980.2,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 1980.2,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 1982.0
+      }
+     },
      "sold": {}
     },
     "P1": {
@@ -181,15 +378,39 @@
      "sold": {}
     },
     "T1": {
-     "cash": 22500.0,
-     "nav": 22500.0,
-     "positions": {},
+     "cash": 12239.622,
+     "nav": 22724.622,
+     "positions": {
+      "AETHER": {
+       "qty": 5,
+       "paid": 10260.378,
+       "entry": 2043.9,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 2043.9,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2097.0
+      }
+     },
      "sold": {}
     },
     "T2": {
-     "cash": 52500.0,
-     "nav": 52500.0,
-     "positions": {},
+     "cash": 28240.3982,
+     "nav": 51801.9482,
+     "positions": {
+      "SHREEJISPG": {
+       "qty": 31,
+       "paid": 24259.6018,
+       "entry": 779.45,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 779.45,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 760.05
+      }
+     },
      "sold": {}
     },
     "U1": {
@@ -199,21 +420,68 @@
      "sold": {}
     },
     "U2": {
-     "cash": 52500.0,
-     "nav": 52500.0,
-     "positions": {},
+     "cash": 4064.630399999998,
+     "nav": 52568.03039999999,
+     "positions": {
+      "LUMAXTECH": {
+       "qty": 9,
+       "paid": 24577.920000000002,
+       "entry": 2720.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 2720.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2746.6
+      },
+      "POLYMED": {
+       "qty": 12,
+       "paid": 23857.4496,
+       "entry": 1980.2,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 1980.2,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 1982.0
+      }
+     },
      "sold": {}
     },
     "V1": {
-     "cash": 15000.0,
-     "nav": 15000.0,
-     "positions": {},
+     "cash": 7956.8898,
+     "nav": 14797.3398,
+     "positions": {
+      "SHREEJISPG": {
+       "qty": 9,
+       "paid": 7043.1102,
+       "entry": 779.45,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 779.45,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 760.05
+      }
+     },
      "sold": {}
     },
     "V2": {
-     "cash": 5000.0,
-     "nav": 5000.0,
-     "positions": {},
+     "cash": 2652.2965999999997,
+     "nav": 4932.446599999999,
+     "positions": {
+      "SHREEJISPG": {
+       "qty": 3,
+       "paid": 2347.7034000000003,
+       "entry": 779.45,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-24",
+       "peak": 779.45,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 760.05
+      }
+     },
      "sold": {}
     },
     "W1": {
@@ -235,10 +503,10 @@
    "lag": 1,
    "fee": 0.002,
    "capital": 1000000,
-   "equity": 1000000,
-   "cash": 1000000,
+   "equity": 999284.8858,
+   "cash": 750084.0658,
    "peak": 1000000,
-   "max_drawdown": 0.0,
+   "max_drawdown": 0.0007151141999999222,
    "start_after": "2026-12-28",
    "sleeves": {
     "A1": {
@@ -254,9 +522,32 @@
      "sold": {}
     },
     "B1": {
-     "cash": 15000.0,
-     "nav": 15000.0,
-     "positions": {},
+     "cash": 850.7579999999998,
+     "nav": 15049.758,
+     "positions": {
+      "ANANDRATHI": {
+       "qty": 3,
+       "paid": 7469.91,
+       "entry": 2485.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2485.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2485.0
+      },
+      "COFORGE": {
+       "qty": 3,
+       "paid": 6679.332,
+       "entry": 2222.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2222.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2248.0
+      }
+     },
      "sold": {}
     },
     "C1": {
@@ -266,9 +557,32 @@
      "sold": {}
     },
     "D1": {
-     "cash": 37500.0,
-     "nav": 37500.0,
-     "positions": {},
+     "cash": 10088.787,
+     "nav": 37519.037,
+     "positions": {
+      "DIACABS": {
+       "qty": 35,
+       "paid": 14052.549,
+       "entry": 400.7,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 400.7,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 398.35
+      },
+      "COFORGE": {
+       "qty": 6,
+       "paid": 13358.664,
+       "entry": 2222.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2222.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2248.0
+      }
+     },
      "sold": {}
     },
     "E1": {
@@ -284,9 +598,21 @@
      "sold": {}
     },
     "F1": {
-     "cash": 22500.0,
-     "nav": 22500.0,
-     "positions": {},
+     "cash": 13182.201599999999,
+     "nav": 22389.5616,
+     "positions": {
+      "BELRISE": {
+       "qty": 32,
+       "paid": 9317.798400000001,
+       "entry": 290.6,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 290.6,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 287.73
+      }
+     },
      "sold": {}
     },
     "F2": {
@@ -302,15 +628,61 @@
      "sold": {}
     },
     "H1": {
-     "cash": 37500.0,
-     "nav": 37500.0,
-     "positions": {},
+     "cash": 2022.3863999999994,
+     "nav": 37533.7864,
+     "positions": {
+      "DIACABS": {
+       "qty": 44,
+       "paid": 17666.0616,
+       "entry": 400.7,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 400.7,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 398.35
+      },
+      "COFORGE": {
+       "qty": 8,
+       "paid": 17811.552,
+       "entry": 2222.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2222.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2248.0
+      }
+     },
      "sold": {}
     },
     "H2": {
-     "cash": 12500.0,
-     "nav": 12500.0,
-     "positions": {},
+     "cash": 2739.518,
+     "nav": 12481.518,
+     "positions": {
+      "ANANDRATHI": {
+       "qty": 2,
+       "paid": 4979.94,
+       "entry": 2485.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2485.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2485.0
+      },
+      "TITAN": {
+       "qty": 1,
+       "paid": 4780.542,
+       "entry": 4771.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 4771.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 4772.0
+      }
+     },
      "sold": {}
     },
     "I1": {
@@ -326,9 +698,32 @@
      "sold": {}
     },
     "J1": {
-     "cash": 35000.0,
-     "nav": 35000.0,
-     "positions": {},
+     "cash": 2623.776799999998,
+     "nav": 35017.7768,
+     "positions": {
+      "KOTAKBANK": {
+       "qty": 31,
+       "paid": 16170.8772,
+       "entry": 520.6,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 520.6,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 516.0
+      },
+      "INDHOTEL": {
+       "qty": 18,
+       "paid": 16205.346,
+       "entry": 898.5,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 898.5,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 911.0
+      }
+     },
      "sold": {}
     },
     "K1": {
@@ -338,9 +733,21 @@
      "sold": {}
     },
     "L1": {
-     "cash": 30000.0,
-     "nav": 30000.0,
-     "positions": {},
+     "cash": 16023.302399999999,
+     "nav": 29834.3424,
+     "positions": {
+      "BELRISE": {
+       "qty": 48,
+       "paid": 13976.697600000001,
+       "entry": 290.6,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 290.6,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 287.73
+      }
+     },
      "sold": {}
     },
     "L2": {
@@ -374,9 +781,21 @@
      "sold": {}
     },
     "O1": {
-     "cash": 15000.0,
-     "nav": 15000.0,
-     "positions": {},
+     "cash": 8011.651199999999,
+     "nav": 14917.1712,
+     "positions": {
+      "BELRISE": {
+       "qty": 24,
+       "paid": 6988.348800000001,
+       "entry": 290.6,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 290.6,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 287.73
+      }
+     },
      "sold": {}
     },
     "P1": {
@@ -410,15 +829,50 @@
      "sold": {}
     },
     "T1": {
-     "cash": 22500.0,
-     "nav": 22500.0,
-     "positions": {},
+     "cash": 14323.68,
+     "nav": 22563.48,
+     "positions": {
+      "LUMAXTECH": {
+       "qty": 3,
+       "paid": 8176.32,
+       "entry": 2720.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2720.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2746.6
+      }
+     },
      "sold": {}
     },
     "T2": {
-     "cash": 52500.0,
-     "nav": 52500.0,
-     "positions": {},
+     "cash": 2707.213200000002,
+     "nav": 52254.913199999995,
+     "positions": {
+      "DIACABS": {
+       "qty": 62,
+       "paid": 24893.086799999997,
+       "entry": 400.7,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 400.7,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 398.35
+      },
+      "ANANDRATHI": {
+       "qty": 10,
+       "paid": 24899.7,
+       "entry": 2485.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2485.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2485.0
+      }
+     },
      "sold": {}
     },
     "U1": {
@@ -428,21 +882,79 @@
      "sold": {}
     },
     "U2": {
-     "cash": 52500.0,
-     "nav": 52500.0,
-     "positions": {},
+     "cash": 27749.597999999994,
+     "nav": 52206.648,
+     "positions": {
+      "BELRISE": {
+       "qty": 85,
+       "paid": 24750.402000000006,
+       "entry": 290.6,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 290.6,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 287.73
+      }
+     },
      "sold": {}
     },
     "V1": {
-     "cash": 15000.0,
-     "nav": 15000.0,
-     "positions": {},
+     "cash": 1495.1441999999997,
+     "nav": 15011.0942,
+     "positions": {
+      "DIACABS": {
+       "qty": 17,
+       "paid": 6825.5238,
+       "entry": 400.7,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 400.7,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 398.35
+      },
+      "COFORGE": {
+       "qty": 3,
+       "paid": 6679.332,
+       "entry": 2222.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2222.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2248.0
+      }
+     },
      "sold": {}
     },
     "V2": {
-     "cash": 5000.0,
-     "nav": 5000.0,
-     "positions": {},
+     "cash": 766.049,
+     "nav": 5005.799,
+     "positions": {
+      "DIACABS": {
+       "qty": 5,
+       "paid": 2007.507,
+       "entry": 400.7,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 400.7,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 398.35
+      },
+      "COFORGE": {
+       "qty": 1,
+       "paid": 2226.444,
+       "entry": 2222.0,
+       "entry_date": "2026-12-29",
+       "signal": "2026-12-28",
+       "peak": 2222.0,
+       "reason": 0,
+       "exit_signal": null,
+       "last": 2248.0
+      }
+     },
      "sold": {}
     },
     "W1": {
