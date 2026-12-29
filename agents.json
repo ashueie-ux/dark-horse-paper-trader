@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:56:16Z",
+ "updated": "2026-12-29T13:56:18Z",
  "agents": {
   "data": {
    "state": "done",
@@ -20,10 +20,10 @@
    "finished": "2026-12-29T13:56:14Z"
   },
   "signals": {
-   "state": "working",
-   "message": "Searching the top 500 stocks",
+   "state": "done",
+   "message": "0 strong highs, 14 pullbacks, 0 retests on 2026-12-29",
    "started": "2026-12-29T13:56:16Z",
-   "finished": null
+   "finished": "2026-12-29T13:56:18Z"
   },
   "trader": {
    "state": "done",
@@ -248,6 +248,12 @@
    "agent": "signals",
    "event": "start",
    "message": "Searching the top 500 stocks"
+  },
+  {
+   "t": "2026-12-29T13:56:18Z",
+   "agent": "signals",
+   "event": "done",
+   "message": "0 strong highs, 14 pullbacks, 0 retests on 2026-12-29"
   }
  ]
 }
