@@ -1,81 +1,81 @@
 {
- "time": "2026-12-29 12:20",
+ "time": "2026-12-29 14:42",
  "prices": {
   "SHREEJISPG": {
    "open": 779.45,
-   "ltp": 812.95,
+   "ltp": 760.05,
    "prev_close": 844.5,
    "source": "NSE"
   },
   "TIMETECHNO": {
    "open": 206.0,
-   "ltp": 209.18,
+   "ltp": 208.01,
    "prev_close": 206.03,
    "source": "NSE"
   },
   "LUMAXTECH": {
    "open": 2720.0,
-   "ltp": 2811.5,
+   "ltp": 2755.6,
    "prev_close": 2719.0,
    "source": "NSE"
   },
   "AEGISLOG": {
    "open": 1542.0,
-   "ltp": 1585.0,
+   "ltp": 1578.6,
    "prev_close": 1543.0,
    "source": "NSE"
   },
   "POLYMED": {
    "open": 1980.2,
-   "ltp": 1991.5,
+   "ltp": 1984.7,
    "prev_close": 1984.7,
    "source": "NSE"
   },
   "AETHER": {
    "open": 2043.9,
-   "ltp": 2103.2,
+   "ltp": 2096.7,
    "prev_close": 2040.3,
    "source": "NSE"
   },
   "ANANDRATHI": {
    "open": 2485.0,
-   "ltp": 2478.8,
+   "ltp": 2473.3,
    "prev_close": 2482.7,
    "source": "NSE"
   },
   "COFORGE": {
    "open": 2222.0,
-   "ltp": 2225.8,
+   "ltp": 2232.8,
    "prev_close": 2222.0,
    "source": "NSE"
   },
   "DIACABS": {
    "open": 400.7,
-   "ltp": 403.9,
+   "ltp": 401.0,
    "prev_close": 401.45,
    "source": "NSE"
   },
   "BELRISE": {
    "open": 290.6,
-   "ltp": 293.61,
+   "ltp": 289.56,
    "prev_close": 289.56,
    "source": "NSE"
   },
   "TITAN": {
    "open": 4771.0,
-   "ltp": 4750.1,
+   "ltp": 4749.0,
    "prev_close": 4791.9,
    "source": "NSE"
   },
   "KOTAKBANK": {
    "open": 520.6,
-   "ltp": 514.15,
+   "ltp": 514.05,
    "prev_close": 516.75,
    "source": "NSE"
   },
   "INDHOTEL": {
    "open": 898.5,
-   "ltp": 909.45,
+   "ltp": 908.1,
    "prev_close": 900.25,
    "source": "NSE"
   }
