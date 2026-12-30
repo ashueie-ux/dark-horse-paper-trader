@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:50:02Z",
+ "updated": "2026-12-30T09:12:15Z",
  "agents": {
   "data": {
    "state": "done",
@@ -56,10 +56,10 @@
    "finished": "2026-12-29T13:57:13Z"
   },
   "watch": {
-   "state": "done",
-   "message": "2 of 2 prices from NSE, both stocks (6 orders) opened within 1% of the last close",
-   "started": "2026-12-30T06:49:52Z",
-   "finished": "2026-12-30T06:50:02Z"
+   "state": "working",
+   "message": "Reading live prices",
+   "started": "2026-12-30T09:12:15Z",
+   "finished": null
   }
  },
  "log": [
@@ -338,6 +338,12 @@
    "agent": "watch",
    "event": "done",
    "message": "2 of 2 prices from NSE, both stocks (6 orders) opened within 1% of the last close"
+  },
+  {
+   "t": "2026-12-30T09:12:15Z",
+   "agent": "watch",
+   "event": "start",
+   "message": "Reading live prices"
   }
  ]
 }
