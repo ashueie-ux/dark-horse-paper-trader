@@ -1,57 +1,39 @@
 {
- "as_of": "2026-12-29",
- "for": "2026-12-30",
+ "as_of": "2026-12-30",
+ "for": "2026-12-31",
  "books": {
   "T": {
-   "sell": [],
+   "sell": [
+    {
+     "rule": "D1",
+     "symbol": "SHREEJISPG",
+     "qty": 17,
+     "close": 722.05,
+     "entry": 779.45,
+     "reason": "Closed below its exit average"
+    }
+   ],
    "buy": [
     {
      "rule": "D1",
-     "symbol": "DIACABS",
-     "qty": 34,
-     "close": 398.35,
-     "signal": "2026-12-28"
-    },
-    {
-     "rule": "H1",
-     "symbol": "DIACABS",
-     "qty": 43,
-     "close": 398.35,
-     "signal": "2026-12-28"
-    },
-    {
-     "rule": "T1",
-     "symbol": "LUMAXTECH",
-     "qty": 3,
-     "close": 2746.6,
-     "signal": "2026-12-28"
-    },
-    {
-     "rule": "T2",
-     "symbol": "DIACABS",
-     "qty": 61,
-     "close": 398.35,
-     "signal": "2026-12-28"
-    },
-    {
-     "rule": "V1",
-     "symbol": "DIACABS",
-     "qty": 17,
-     "close": 398.35,
-     "signal": "2026-12-28"
-    },
-    {
-     "rule": "V2",
-     "symbol": "DIACABS",
-     "qty": 5,
-     "close": 398.35,
-     "signal": "2026-12-28"
+     "symbol": "SBC",
+     "qty": 206,
+     "close": 65.19,
+     "signal": "2026-12-29"
     }
    ]
   },
   "N": {
    "sell": [],
-   "buy": []
+   "buy": [
+    {
+     "rule": "T1",
+     "symbol": "GLENMARK",
+     "qty": 3,
+     "close": 3412.5,
+     "signal": "2026-12-30"
+    }
+   ]
   }
  }
 }

@@ -1,11 +1,11 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "gates": {
   "A1": 1,
   "A2": 1,
   "B1": 2,
   "C1": 1,
-  "D1": 2,
+  "D1": 1,
   "E1": 0,
   "E2": 0,
   "F1": 2,
@@ -38,37 +38,17 @@
   "W1": 1,
   "X1": 0
  },
- "breadth": 0.406,
+ "breadth": 0.386,
  "setups": [
   {
-   "symbol": "SBC",
+   "symbol": "CYIENT",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.878,
-   "return_3m": 0.478,
-   "volume": 1.09,
+   "return_6m": 0.629,
+   "return_3m": 0.312,
+   "volume": 0.59,
    "rules": [
-    "B1",
-    "D1",
-    "H1",
-    "J1",
-    "T2",
-    "V1",
-    "V2"
-   ]
-  },
-  {
-   "symbol": "COFORGE",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.507,
-   "return_3m": 0.26,
-   "volume": 0.29,
-   "rules": [
-    "B1",
-    "D1",
     "H1",
     "T2",
     "V1",
@@ -76,28 +56,214 @@
    ]
   },
   {
-   "symbol": "INDHOTEL",
+   "symbol": "LENSKART",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.288,
-   "return_3m": 0.253,
-   "volume": 1.0,
+   "return_6m": 0.447,
+   "return_3m": 0.137,
+   "volume": 4.47,
+   "rules": [
+    "B1",
+    "T2",
+    "V2"
+   ]
+  },
+  {
+   "symbol": "PTCIL",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.499,
+   "return_3m": 0.185,
+   "volume": 1.52,
+   "rules": [
+    "H1",
+    "V1"
+   ]
+  },
+  {
+   "symbol": "MEESHO",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.426,
+   "return_3m": 0.265,
+   "volume": 1.01,
+   "rules": [
+    "B1",
+    "J1"
+   ]
+  },
+  {
+   "symbol": "GLENMARK",
+   "setups": [
+    "Strong high"
+   ],
+   "return_6m": 0.548,
+   "return_3m": 0.467,
+   "volume": 1.94,
+   "rules": [
+    "T1"
+   ]
+  },
+  {
+   "symbol": "GROWW",
+   "setups": [
+    "Strong high"
+   ],
+   "return_6m": 0.256,
+   "return_3m": 0.384,
+   "volume": 1.48,
+   "rules": [
+    "T1"
+   ]
+  },
+  {
+   "symbol": "TORNTPHARM",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.123,
+   "return_3m": 0.065,
+   "volume": 1.52,
+   "rules": [
+    "H2"
+   ]
+  },
+  {
+   "symbol": "BANKBARODA",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.079,
+   "return_3m": 0.292,
+   "volume": 0.59,
    "rules": [
     "J1"
    ]
   },
   {
-   "symbol": "M&M",
+   "symbol": "GRASIM",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.118,
-   "return_3m": 0.139,
-   "volume": 0.69,
+   "return_6m": 0.025,
+   "return_3m": 0.008,
+   "volume": 2.58,
    "rules": [
     "H2"
    ]
+  },
+  {
+   "symbol": "SANSERA",
+   "setups": [
+    "Strong high"
+   ],
+   "return_6m": 0.724,
+   "return_3m": 0.237,
+   "volume": 6.48,
+   "rules": []
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "setups": [
+    "Strong high"
+   ],
+   "return_6m": 0.5,
+   "return_3m": 0.347,
+   "volume": 3.22,
+   "rules": []
+  },
+  {
+   "symbol": "DYNAMATECH",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.434,
+   "return_3m": 0.134,
+   "volume": 2.31,
+   "rules": []
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.414,
+   "return_3m": 0.261,
+   "volume": 9.48,
+   "rules": []
+  },
+  {
+   "symbol": "AEGISLOG",
+   "setups": [
+    "Strong high"
+   ],
+   "return_6m": 0.379,
+   "return_3m": 0.237,
+   "volume": 2.02,
+   "rules": []
+  },
+  {
+   "symbol": "CPPLUS",
+   "setups": [
+    "Strong high"
+   ],
+   "return_6m": 0.294,
+   "return_3m": 0.268,
+   "volume": 8.68,
+   "rules": []
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.257,
+   "return_3m": 0.062,
+   "volume": 2.32,
+   "rules": []
+  },
+  {
+   "symbol": "GABRIEL",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.236,
+   "return_3m": 0.135,
+   "volume": 2.51,
+   "rules": []
+  },
+  {
+   "symbol": "NYKAA",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.235,
+   "return_3m": 0.179,
+   "volume": 4.62,
+   "rules": []
+  },
+  {
+   "symbol": "SYRMA",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.224,
+   "return_3m": -0.021,
+   "volume": 2.28,
+   "rules": []
+  },
+  {
+   "symbol": "POONAWALLA",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.192,
+   "return_3m": 0.181,
+   "volume": 1.45,
+   "rules": []
   },
   {
    "symbol": "BAJFINANCE",
@@ -105,100 +271,38 @@
     "Pullback"
    ],
    "return_6m": 0.11,
+   "return_3m": 0.132,
+   "volume": 2.33,
+   "rules": []
+  },
+  {
+   "symbol": "TITAN",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.089,
+   "return_3m": -0.005,
+   "volume": 0.81,
+   "rules": []
+  },
+  {
+   "symbol": "BIOCON",
+   "setups": [
+    "Strong high"
+   ],
+   "return_6m": 0.072,
+   "return_3m": 0.196,
+   "volume": 1.81,
+   "rules": []
+  },
+  {
+   "symbol": "CIPLA",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.033,
    "return_3m": 0.094,
-   "volume": 0.49,
-   "rules": [
-    "H2"
-   ]
-  },
-  {
-   "symbol": "PARAS",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.282,
-   "return_3m": 0.148,
-   "volume": 0.24,
-   "rules": []
-  },
-  {
-   "symbol": "ANGELONE",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.18,
-   "return_3m": 0.347,
-   "volume": 0.61,
-   "rules": []
-  },
-  {
-   "symbol": "ITCHOTELS",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.13,
-   "return_3m": 0.22,
-   "volume": 0.12,
-   "rules": []
-  },
-  {
-   "symbol": "MOTHERSON",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.106,
-   "return_3m": 0.005,
-   "volume": 0.84,
-   "rules": []
-  },
-  {
-   "symbol": "GRANULES",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.077,
-   "return_3m": -0.014,
-   "volume": 0.75,
-   "rules": []
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.07,
-   "return_3m": 0.033,
-   "volume": 0.73,
-   "rules": []
-  },
-  {
-   "symbol": "HDFCAMC",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.025,
-   "return_3m": 0.123,
-   "volume": 0.73,
-   "rules": []
-  },
-  {
-   "symbol": "TRENT",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.002,
-   "return_3m": 0.223,
-   "volume": 0.6,
-   "rules": []
-  },
-  {
-   "symbol": "PIDILITIND",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": -0.002,
-   "return_3m": 0.052,
-   "volume": 0.66,
+   "volume": 0.95,
    "rules": []
   }
  ]
