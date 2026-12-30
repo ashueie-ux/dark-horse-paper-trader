@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:56:21Z",
+ "updated": "2026-12-30T13:56:24Z",
  "agents": {
   "data": {
    "state": "done",
@@ -38,10 +38,10 @@
    "finished": "2026-12-30T13:56:19Z"
   },
   "planner": {
-   "state": "working",
-   "message": "Writing the next orders",
+   "state": "done",
+   "message": "For 2026-12-31: buy 1 stocks, sell 1, in the Tested book",
    "started": "2026-12-30T13:56:21Z",
-   "finished": null
+   "finished": "2026-12-30T13:56:24Z"
   },
   "news": {
    "state": "done",
@@ -428,6 +428,12 @@
    "agent": "planner",
    "event": "start",
    "message": "Writing the next orders"
+  },
+  {
+   "t": "2026-12-30T13:56:24Z",
+   "agent": "planner",
+   "event": "done",
+   "message": "For 2026-12-31: buy 1 stocks, sell 1, in the Tested book"
   }
  ]
 }
