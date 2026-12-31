@@ -1,0 +1,100 @@
+{
+ "time": "2026-12-31 09:42",
+ "prices": {
+  "SBC": {
+   "open": 67.48,
+   "ltp": 66.59,
+   "prev_close": 65.19,
+   "source": "NSE"
+  },
+  "SHREEJISPG": {
+   "open": 685.95,
+   "ltp": 685.95,
+   "prev_close": 722.05,
+   "source": "NSE"
+  },
+  "GLENMARK": {
+   "open": 3373.0,
+   "ltp": 3309.0,
+   "prev_close": 3412.5,
+   "source": "NSE"
+  },
+  "AEGISLOG": {
+   "open": 1616.199951171875,
+   "ltp": 1603.3,
+   "prev_close": 1618.6,
+   "source": "Yahoo"
+  },
+  "AETHER": {
+   "open": 2119.699951171875,
+   "ltp": 2092.7,
+   "prev_close": 2150.0,
+   "source": "Yahoo"
+  },
+  "ANANDRATHI": {
+   "open": 2481.0,
+   "ltp": 2467.0,
+   "prev_close": 2465.0,
+   "source": "Yahoo"
+  },
+  "BELRISE": {
+   "open": 276.010009765625,
+   "ltp": 273.05,
+   "prev_close": 276.01,
+   "source": "Yahoo"
+  },
+  "COFORGE": {
+   "open": 2280.0,
+   "ltp": 2240.5,
+   "prev_close": 2291.0,
+   "source": "Yahoo"
+  },
+  "DIACABS": {
+   "open": 384.6499938964844,
+   "ltp": 373.55,
+   "prev_close": 385.9,
+   "source": "Yahoo"
+  },
+  "INDHOTEL": {
+   "open": 909.8499755859375,
+   "ltp": 914.4,
+   "prev_close": 907.0,
+   "source": "Yahoo"
+  },
+  "KOTAKBANK": {
+   "open": 509.04998779296875,
+   "ltp": 514.0,
+   "prev_close": 506.3,
+   "source": "Yahoo"
+  },
+  "LUMAXTECH": {
+   "open": 2770.0,
+   "ltp": 2719.5,
+   "prev_close": 2750.2,
+   "source": "Yahoo"
+  },
+  "POLYMED": {
+   "open": 1897.0,
+   "ltp": 1938.7,
+   "prev_close": 1887.7,
+   "source": "Yahoo"
+  },
+  "TIMETECHNO": {
+   "open": 199.9499969482422,
+   "ltp": 199.04,
+   "prev_close": 199.5,
+   "source": "Yahoo"
+  },
+  "TITAN": {
+   "open": 4780.0,
+   "ltp": 4658.5,
+   "prev_close": 4795.2,
+   "source": "Yahoo"
+  }
+ },
+ "value": {
+  "T": 982514.33,
+  "N": 991844.87
+ },
+ "missing": []
+}
