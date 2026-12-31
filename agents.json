@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:55:19Z",
+ "updated": "2026-12-31T13:55:23Z",
  "agents": {
   "data": {
    "state": "done",
@@ -14,10 +14,10 @@
    "finished": "2026-12-31T13:55:10Z"
   },
   "regime": {
-   "state": "working",
-   "message": "Measuring breadth and trend",
+   "state": "done",
+   "message": "Breadth 40%. 15 of 36 rules may buy, 15 hold, 6 sell out",
    "started": "2026-12-31T13:55:19Z",
-   "finished": null
+   "finished": "2026-12-31T13:55:23Z"
   },
   "signals": {
    "state": "done",
@@ -524,6 +524,12 @@
    "agent": "regime",
    "event": "start",
    "message": "Measuring breadth and trend"
+  },
+  {
+   "t": "2026-12-31T13:55:23Z",
+   "agent": "regime",
+   "event": "done",
+   "message": "Breadth 40%. 15 of 36 rules may buy, 15 hold, 6 sell out"
   }
  ]
 }
