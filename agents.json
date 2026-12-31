@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:55:10Z",
+ "updated": "2026-12-31T13:55:19Z",
  "agents": {
   "data": {
    "state": "done",
@@ -14,10 +14,10 @@
    "finished": "2026-12-31T13:55:10Z"
   },
   "regime": {
-   "state": "done",
-   "message": "Breadth 39%. 14 of 36 rules may buy, 16 hold, 6 sell out",
-   "started": "2026-12-30T13:55:58Z",
-   "finished": "2026-12-30T13:56:03Z"
+   "state": "working",
+   "message": "Measuring breadth and trend",
+   "started": "2026-12-31T13:55:19Z",
+   "finished": null
   },
   "signals": {
    "state": "done",
@@ -518,6 +518,12 @@
    "agent": "actions",
    "event": "done",
    "message": "566 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2026-12-31T13:55:19Z",
+   "agent": "regime",
+   "event": "start",
+   "message": "Measuring breadth and trend"
   }
  ]
 }
