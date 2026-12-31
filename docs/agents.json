@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:50:20Z",
+ "updated": "2026-12-31T09:12:43Z",
  "agents": {
   "data": {
    "state": "done",
@@ -57,9 +57,9 @@
   },
   "watch": {
    "state": "done",
-   "message": "15 of 15 prices. SHREEJISPG still 5% down with no trades away from that price, SBC 1.6% up, GLENMARK 3.5% down",
-   "started": "2026-12-31T06:50:00Z",
-   "finished": "2026-12-31T06:50:20Z"
+   "message": "15 of 15 prices. All 3 orders have NSE quotes; SHREEJISPG has traded only at 685.95, 5% down, so its sale may have to wait",
+   "started": "2026-12-31T09:12:12Z",
+   "finished": "2026-12-31T09:12:43Z"
   }
  },
  "log": [
@@ -482,6 +482,18 @@
    "agent": "watch",
    "event": "done",
    "message": "15 of 15 prices. SHREEJISPG still 5% down with no trades away from that price, SBC 1.6% up, GLENMARK 3.5% down"
+  },
+  {
+   "t": "2026-12-31T09:12:12Z",
+   "agent": "watch",
+   "event": "start",
+   "message": "Reading live prices"
+  },
+  {
+   "t": "2026-12-31T09:12:43Z",
+   "agent": "watch",
+   "event": "done",
+   "message": "15 of 15 prices. All 3 orders have NSE quotes; SHREEJISPG has traded only at 685.95, 5% down, so its sale may have to wait"
   }
  ]
 }
