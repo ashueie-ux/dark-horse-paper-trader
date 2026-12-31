@@ -1,2 +1,3 @@
 date,book,rule,side,symbol,reason
 2026-12-29,N,H2,BUY,EICHERMOT,One share costs more than the order
+2026-12-31,T,D1,SELL,SHREEJISPG,"Locked at one price or not traded, sale waits"

@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-30",
- "for": "2026-12-31",
+ "as_of": "2026-12-31",
+ "for": "2027-01-01",
  "books": {
   "T": {
    "sell": [
@@ -8,18 +8,101 @@
      "rule": "D1",
      "symbol": "SHREEJISPG",
      "qty": 17,
-     "close": 722.05,
+     "close": 685.95,
+     "entry": 779.45,
+     "reason": "Closed below its exit average"
+    },
+    {
+     "rule": "H1",
+     "symbol": "SHREEJISPG",
+     "qty": 22,
+     "close": 685.95,
+     "entry": 779.45,
+     "reason": "Closed below its exit average"
+    },
+    {
+     "rule": "H2",
+     "symbol": "SHREEJISPG",
+     "qty": 7,
+     "close": 685.95,
+     "entry": 779.45,
+     "reason": "Closed below its exit average"
+    },
+    {
+     "rule": "J1",
+     "symbol": "SHREEJISPG",
+     "qty": 21,
+     "close": 685.95,
+     "entry": 779.45,
+     "reason": "Closed below its exit average"
+    },
+    {
+     "rule": "T2",
+     "symbol": "SHREEJISPG",
+     "qty": 31,
+     "close": 685.95,
+     "entry": 779.45,
+     "reason": "Closed below its exit average"
+    },
+    {
+     "rule": "V1",
+     "symbol": "SHREEJISPG",
+     "qty": 9,
+     "close": 685.95,
+     "entry": 779.45,
+     "reason": "Closed below its exit average"
+    },
+    {
+     "rule": "V2",
+     "symbol": "SHREEJISPG",
+     "qty": 3,
+     "close": 685.95,
      "entry": 779.45,
      "reason": "Closed below its exit average"
     }
    ],
    "buy": [
     {
-     "rule": "D1",
-     "symbol": "SBC",
-     "qty": 206,
-     "close": 65.19,
-     "signal": "2026-12-29"
+     "rule": "H1",
+     "symbol": "CYIENT",
+     "qty": 11,
+     "close": 1433.9,
+     "signal": "2026-12-30"
+    },
+    {
+     "rule": "H2",
+     "symbol": "GRASIM",
+     "qty": 1,
+     "close": 3120.2,
+     "signal": "2026-12-30"
+    },
+    {
+     "rule": "J1",
+     "symbol": "BANKBARODA",
+     "qty": 53,
+     "close": 289.55,
+     "signal": "2026-12-30"
+    },
+    {
+     "rule": "T2",
+     "symbol": "LENSKART",
+     "qty": 32,
+     "close": 721.0,
+     "signal": "2026-12-30"
+    },
+    {
+     "rule": "V1",
+     "symbol": "CYIENT",
+     "qty": 4,
+     "close": 1433.9,
+     "signal": "2026-12-30"
+    },
+    {
+     "rule": "V2",
+     "symbol": "LENSKART",
+     "qty": 3,
+     "close": 721.0,
+     "signal": "2026-12-30"
     }
    ]
   },
@@ -27,11 +110,60 @@
    "sell": [],
    "buy": [
     {
-     "rule": "T1",
-     "symbol": "GLENMARK",
+     "rule": "F1",
+     "symbol": "LUMAXTECH",
      "qty": 3,
-     "close": 3412.5,
-     "signal": "2026-12-30"
+     "close": 2879.9,
+     "signal": "2026-12-31"
+    },
+    {
+     "rule": "F2",
+     "symbol": "LUMAXTECH",
+     "qty": 8,
+     "close": 2879.9,
+     "signal": "2026-12-31"
+    },
+    {
+     "rule": "F2",
+     "symbol": "AEGISLOG",
+     "qty": 14,
+     "close": 1660.6,
+     "signal": "2026-12-31"
+    },
+    {
+     "rule": "L1",
+     "symbol": "GLENMARK",
+     "qty": 4,
+     "close": 3361.3,
+     "signal": "2026-12-31"
+    },
+    {
+     "rule": "L2",
+     "symbol": "GLENMARK",
+     "qty": 1,
+     "close": 3361.3,
+     "signal": "2026-12-31"
+    },
+    {
+     "rule": "L2",
+     "symbol": "LUMAXTECH",
+     "qty": 2,
+     "close": 2879.9,
+     "signal": "2026-12-31"
+    },
+    {
+     "rule": "O1",
+     "symbol": "GLENMARK",
+     "qty": 2,
+     "close": 3361.3,
+     "signal": "2026-12-31"
+    },
+    {
+     "rule": "U2",
+     "symbol": "CRAFTSMAN",
+     "qty": 1,
+     "close": 14001.0,
+     "signal": "2026-12-31"
     }
    ]
   }
