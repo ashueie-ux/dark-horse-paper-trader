@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:12:21Z",
+ "updated": "2026-12-31T06:50:00Z",
  "agents": {
   "data": {
    "state": "done",
@@ -56,10 +56,10 @@
    "finished": "2026-12-30T13:57:22Z"
   },
   "watch": {
-   "state": "done",
-   "message": "15 of 15 prices. SBC opened 3.5% up, SHREEJISPG 5% down with no trades away from that price",
-   "started": "2026-12-31T04:11:50Z",
-   "finished": "2026-12-31T04:12:21Z"
+   "state": "working",
+   "message": "Reading live prices",
+   "started": "2026-12-31T06:50:00Z",
+   "finished": null
   }
  },
  "log": [
@@ -470,6 +470,12 @@
    "agent": "watch",
    "event": "done",
    "message": "15 of 15 prices. SBC opened 3.5% up, SHREEJISPG 5% down with no trades away from that price"
+  },
+  {
+   "t": "2026-12-31T06:50:00Z",
+   "agent": "watch",
+   "event": "start",
+   "message": "Reading live prices"
   }
  ]
 }
