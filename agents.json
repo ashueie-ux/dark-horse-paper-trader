@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:55:27Z",
+ "updated": "2026-12-31T13:55:29Z",
  "agents": {
   "data": {
    "state": "done",
@@ -26,10 +26,10 @@
    "finished": "2026-12-31T13:55:26Z"
   },
   "trader": {
-   "state": "working",
-   "message": "Booking fills for 1 session(s)",
+   "state": "done",
+   "message": "1 buys and 0 sales booked",
    "started": "2026-12-31T13:55:27Z",
-   "finished": null
+   "finished": "2026-12-31T13:55:29Z"
   },
   "risk": {
    "state": "done",
@@ -548,6 +548,12 @@
    "agent": "trader",
    "event": "start",
    "message": "Booking fills for 1 session(s)"
+  },
+  {
+   "t": "2026-12-31T13:55:29Z",
+   "agent": "trader",
+   "event": "done",
+   "message": "1 buys and 0 sales booked"
   }
  ]
 }
