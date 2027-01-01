@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:56:10Z",
+ "updated": "2027-01-01T13:56:14Z",
  "agents": {
   "data": {
    "state": "done",
@@ -44,10 +44,10 @@
    "finished": "2027-01-01T13:56:10Z"
   },
   "news": {
-   "state": "done",
-   "message": "8 checked, 3 flagged",
-   "started": "2026-12-31T13:55:40Z",
-   "finished": "2026-12-31T13:56:24Z"
+   "state": "working",
+   "message": "Reading news on 2 planned buys",
+   "started": "2027-01-01T13:56:14Z",
+   "finished": null
   },
   "reporter": {
    "state": "done",
@@ -722,6 +722,12 @@
    "agent": "planner",
    "event": "done",
    "message": "For 2027-01-04: buy 2 stocks, sell 0, in the Tested book"
+  },
+  {
+   "t": "2027-01-01T13:56:14Z",
+   "agent": "news",
+   "event": "start",
+   "message": "Reading news on 2 planned buys"
   }
  ]
 }
