@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "gates": {
   "A1": 1,
   "A2": 1,
@@ -38,78 +38,33 @@
   "W1": 1,
   "X1": 0
  },
- "breadth": 0.402,
+ "breadth": 0.4718,
  "setups": [
   {
-   "symbol": "KMEW",
+   "symbol": "ATHERENERG",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.645,
-   "return_3m": 0.175,
-   "volume": 0.74,
+   "return_6m": 0.841,
+   "return_3m": 0.476,
+   "volume": 0.6,
    "rules": [
     "D1",
     "H1",
+    "J1",
     "T2",
     "V1",
     "V2"
    ]
   },
   {
-   "symbol": "GLENMARK",
-   "setups": [
-    "Retest"
-   ],
-   "return_6m": 0.555,
-   "return_3m": 0.377,
-   "volume": 0.51,
-   "rules": [
-    "F1",
-    "L1",
-    "L2",
-    "O1",
-    "U2"
-   ]
-  },
-  {
-   "symbol": "CRAFTSMAN",
-   "setups": [
-    "Retest"
-   ],
-   "return_6m": 0.505,
-   "return_3m": 0.333,
-   "volume": 0.84,
-   "rules": [
-    "L1",
-    "L2",
-    "O1",
-    "U2"
-   ]
-  },
-  {
-   "symbol": "LUMAXTECH",
-   "setups": [
-    "Strong high",
-    "Retest"
-   ],
-   "return_6m": 0.887,
-   "return_3m": 0.432,
-   "volume": 1.52,
-   "rules": [
-    "F1",
-    "F2",
-    "T1"
-   ]
-  },
-  {
-   "symbol": "PPLPHARMA",
+   "symbol": "SETL",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.604,
-   "return_3m": 0.293,
-   "volume": 0.94,
+   "return_6m": 0.778,
+   "return_3m": 0.247,
+   "volume": 0.42,
    "rules": [
     "D1",
     "H1",
@@ -117,188 +72,209 @@
    ]
   },
   {
-   "symbol": "MEESHO",
+   "symbol": "AARTIPHARM",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.472,
-   "return_3m": 0.245,
-   "volume": 0.91,
+   "return_6m": 0.691,
+   "return_3m": 0.236,
+   "volume": 0.53,
    "rules": [
-    "B1",
+    "T2",
     "V2"
    ]
   },
   {
-   "symbol": "KOTAKBANK",
+   "symbol": "GLAND",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.303,
-   "return_3m": 0.285,
-   "volume": 1.12,
-   "rules": [
-    "H2",
-    "J1"
-   ]
-  },
-  {
-   "symbol": "ANANDRATHI",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.267,
-   "return_3m": 0.185,
-   "volume": 0.95,
+   "return_6m": 0.381,
+   "return_3m": 0.165,
+   "volume": 0.57,
    "rules": [
     "B1",
-    "T2"
+    "H2"
    ]
   },
   {
-   "symbol": "AEGISLOG",
+   "symbol": "FORCEMOT",
    "setups": [
-    "Retest"
+    "Strong high"
    ],
-   "return_6m": 0.324,
-   "return_3m": 0.278,
-   "volume": 0.88,
+   "return_6m": 0.451,
+   "return_3m": 0.648,
+   "volume": 1.56,
    "rules": [
-    "F2"
+    "T1"
    ]
   },
   {
-   "symbol": "INDHOTEL",
+   "symbol": "LENSKART",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.287,
-   "return_3m": 0.295,
-   "volume": 1.07,
+   "return_6m": 0.376,
+   "return_3m": 0.066,
+   "volume": 0.28,
+   "rules": [
+    "B1"
+   ]
+  },
+  {
+   "symbol": "EICHERMOT",
+   "setups": [
+    "Strong high"
+   ],
+   "return_6m": 0.22,
+   "return_3m": 0.237,
+   "volume": 3.64,
+   "rules": [
+    "T1"
+   ]
+  },
+  {
+   "symbol": "BSE",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.087,
+   "return_3m": 0.349,
+   "volume": 0.64,
    "rules": [
     "J1"
    ]
   },
   {
-   "symbol": "TIMETECHNO",
+   "symbol": "GRASIM",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.141,
-   "return_3m": 0.101,
-   "volume": 0.64,
+   "return_6m": -0.012,
+   "return_3m": 0.023,
+   "volume": 0.55,
    "rules": [
     "H2"
    ]
   },
   {
+   "symbol": "UNIMECH",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.666,
+   "return_3m": 0.135,
+   "volume": 0.42,
+   "rules": []
+  },
+  {
    "symbol": "URBANCO",
    "setups": [
-    "Pullback"
+    "Strong high"
    ],
-   "return_6m": 0.589,
-   "return_3m": 0.248,
-   "volume": 0.56,
+   "return_6m": 0.612,
+   "return_3m": 0.35,
+   "volume": 1.62,
    "rules": []
   },
   {
-   "symbol": "QPOWER",
+   "symbol": "PARAGMILK",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.426,
-   "return_3m": 0.048,
-   "volume": 1.0,
+   "return_6m": 0.555,
+   "return_3m": 0.339,
+   "volume": 0.32,
    "rules": []
   },
   {
-   "symbol": "BLISSGVS",
+   "symbol": "MEESHO",
    "setups": [
-    "Pullback"
+    "Strong high"
    ],
-   "return_6m": 0.367,
-   "return_3m": 0.007,
-   "volume": 1.61,
+   "return_6m": 0.514,
+   "return_3m": 0.27,
+   "volume": 2.7,
    "rules": []
   },
   {
-   "symbol": "UNOMINDA",
+   "symbol": "MCX",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.305,
-   "return_3m": 0.222,
-   "volume": 0.7,
-   "rules": []
-  },
-  {
-   "symbol": "LODHA",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.29,
-   "return_3m": 0.157,
+   "return_6m": 0.376,
+   "return_3m": 0.219,
    "volume": 1.22,
    "rules": []
   },
   {
-   "symbol": "LALPATHLAB",
+   "symbol": "PERSISTENT",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.22,
-   "return_3m": 0.015,
-   "volume": 0.28,
-   "rules": []
-  },
-  {
-   "symbol": "DLF",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.215,
-   "return_3m": 0.207,
-   "volume": 0.39,
-   "rules": []
-  },
-  {
-   "symbol": "PETRONET",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.207,
-   "return_3m": 0.191,
-   "volume": 1.05,
-   "rules": []
-  },
-  {
-   "symbol": "EICHERMOT",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.189,
+   "return_6m": 0.362,
    "return_3m": 0.182,
-   "volume": 1.13,
+   "volume": 0.59,
    "rules": []
   },
   {
-   "symbol": "MANKIND",
+   "symbol": "BEML",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.143,
-   "return_3m": 0.118,
-   "volume": 1.07,
+   "return_6m": 0.354,
+   "return_3m": 0.269,
+   "volume": 1.92,
    "rules": []
   },
   {
-   "symbol": "ANGELONE",
+   "symbol": "AEGISVOPAK",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.142,
-   "return_3m": 0.422,
+   "return_6m": 0.342,
+   "return_3m": 0.061,
+   "volume": 0.59,
+   "rules": []
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.213,
+   "return_3m": 0.071,
+   "volume": 0.78,
+   "rules": []
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.185,
+   "return_3m": 0.121,
    "volume": 0.64,
+   "rules": []
+  },
+  {
+   "symbol": "ACUTAAS",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.168,
+   "return_3m": 0.315,
+   "volume": 0.41,
+   "rules": []
+  },
+  {
+   "symbol": "POONAWALLA",
+   "setups": [
+    "Pullback"
+   ],
+   "return_6m": 0.156,
+   "return_3m": 0.19,
+   "volume": 0.71,
    "rules": []
   },
   {
@@ -306,109 +282,49 @@
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.129,
-   "return_3m": 0.016,
-   "volume": 0.38,
+   "return_6m": 0.154,
+   "return_3m": 0.017,
+   "volume": 0.2,
    "rules": []
   },
   {
-   "symbol": "DATAPATTNS",
+   "symbol": "KFINTECH",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.119,
-   "return_3m": 0.202,
-   "volume": 0.48,
-   "rules": []
-  },
-  {
-   "symbol": "M&M",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.112,
-   "return_3m": 0.181,
-   "volume": 0.91,
-   "rules": []
-  },
-  {
-   "symbol": "BAJAJHLDNG",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.103,
-   "return_3m": 0.115,
-   "volume": 0.84,
-   "rules": []
-  },
-  {
-   "symbol": "ABB",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.095,
-   "return_3m": 0.141,
-   "volume": 0.47,
-   "rules": []
-  },
-  {
-   "symbol": "STARHEALTH",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.09,
+   "return_6m": 0.15,
    "return_3m": 0.189,
-   "volume": 0.86,
+   "volume": 0.41,
    "rules": []
   },
   {
-   "symbol": "BHEL",
+   "symbol": "MARICO",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.071,
-   "return_3m": 0.072,
-   "volume": 1.17,
+   "return_6m": 0.109,
+   "return_3m": 0.208,
+   "volume": 0.29,
    "rules": []
   },
   {
-   "symbol": "SIEMENS",
+   "symbol": "PWL",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.062,
-   "return_3m": 0.019,
-   "volume": 0.3,
+   "return_6m": 0.08,
+   "return_3m": 0.166,
+   "volume": 0.59,
    "rules": []
   },
   {
-   "symbol": "GOKEX",
+   "symbol": "PNBHOUSING",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.058,
-   "return_3m": 0.385,
-   "volume": 0.32,
-   "rules": []
-  },
-  {
-   "symbol": "BSE",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.052,
-   "return_3m": 0.297,
-   "volume": 0.81,
-   "rules": []
-  },
-  {
-   "symbol": "KPRMILL",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.043,
-   "return_3m": 0.15,
-   "volume": 0.66,
+   "return_6m": 0.055,
+   "return_3m": -0.006,
+   "volume": 0.53,
    "rules": []
   },
   {
@@ -416,59 +332,29 @@
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.038,
-   "return_3m": 0.08,
-   "volume": 0.99,
-   "rules": []
-  },
-  {
-   "symbol": "CASTROLIND",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.037,
-   "return_3m": -0.043,
-   "volume": 0.98,
-   "rules": []
-  },
-  {
-   "symbol": "NH",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": 0.022,
-   "return_3m": 0.119,
+   "return_6m": 0.048,
+   "return_3m": 0.082,
    "volume": 0.86,
    "rules": []
   },
   {
-   "symbol": "ADANIPORTS",
+   "symbol": "AXISBANK",
    "setups": [
     "Pullback"
    ],
-   "return_6m": 0.005,
-   "return_3m": 0.02,
-   "volume": 0.63,
+   "return_6m": 0.044,
+   "return_3m": 0.161,
+   "volume": 0.6,
    "rules": []
   },
   {
-   "symbol": "MAXHEALTH",
+   "symbol": "IDFCFIRSTB",
    "setups": [
     "Pullback"
    ],
-   "return_6m": -0.021,
-   "return_3m": 0.136,
-   "volume": 0.63,
-   "rules": []
-  },
-  {
-   "symbol": "HDFCAMC",
-   "setups": [
-    "Pullback"
-   ],
-   "return_6m": -0.022,
-   "return_3m": 0.208,
-   "volume": 0.45,
+   "return_6m": 0.033,
+   "return_3m": 0.009,
+   "volume": 0.43,
    "rules": []
   }
  ]
