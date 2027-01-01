@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:55:56Z",
+ "updated": "2027-01-01T13:55:57Z",
  "agents": {
   "data": {
    "state": "done",
@@ -20,10 +20,10 @@
    "finished": "2027-01-01T13:55:56Z"
   },
   "signals": {
-   "state": "done",
-   "message": "1 strong highs, 35 pullbacks, 4 retests on 2026-12-31",
-   "started": "2026-12-31T13:55:24Z",
-   "finished": "2026-12-31T13:55:26Z"
+   "state": "working",
+   "message": "Searching the top 500 stocks",
+   "started": "2027-01-01T13:55:57Z",
+   "finished": null
   },
   "trader": {
    "state": "done",
@@ -674,6 +674,12 @@
    "agent": "regime",
    "event": "done",
    "message": "Breadth 47%. 15 of 36 rules may buy, 15 hold, 6 sell out"
+  },
+  {
+   "t": "2027-01-01T13:55:57Z",
+   "agent": "signals",
+   "event": "start",
+   "message": "Searching the top 500 stocks"
   }
  ]
 }
