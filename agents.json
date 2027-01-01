@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T09:12:59Z",
+ "updated": "2027-01-01T13:53:54Z",
  "agents": {
   "data": {
-   "state": "done",
-   "message": "2,660 stocks priced for 2026-12-31, 1,013 sessions of history",
-   "started": "2026-12-31T13:53:40Z",
-   "finished": "2026-12-31T13:54:41Z"
+   "state": "working",
+   "message": "Downloading NSE price files",
+   "started": "2027-01-01T13:53:54Z",
+   "finished": null
   },
   "actions": {
    "state": "done",
@@ -638,6 +638,12 @@
    "agent": "watch",
    "event": "done",
    "message": "19 of 19 prices, 13 of 21 orders opened within 1% of the last close. SHREEJISPG opened 5% lower"
+  },
+  {
+   "t": "2027-01-01T13:53:54Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
   }
  ]
 }
