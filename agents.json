@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:12:08Z",
+ "updated": "2027-01-01T09:12:59Z",
  "agents": {
   "data": {
    "state": "done",
@@ -56,10 +56,10 @@
    "finished": "2026-12-31T13:56:28Z"
   },
   "watch": {
-   "state": "working",
-   "message": "Reading live prices",
+   "state": "done",
+   "message": "19 of 19 prices, 13 of 21 orders opened within 1% of the last close. SHREEJISPG opened 5% lower",
    "started": "2027-01-01T09:12:08Z",
-   "finished": null
+   "finished": "2027-01-01T09:12:59Z"
   }
  },
  "log": [
@@ -632,6 +632,12 @@
    "agent": "watch",
    "event": "start",
    "message": "Reading live prices"
+  },
+  {
+   "t": "2027-01-01T09:12:59Z",
+   "agent": "watch",
+   "event": "done",
+   "message": "19 of 19 prices, 13 of 21 orders opened within 1% of the last close. SHREEJISPG opened 5% lower"
   }
  ]
 }
