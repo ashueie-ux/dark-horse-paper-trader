@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:55:59Z",
+ "updated": "2027-01-01T13:56:01Z",
  "agents": {
   "data": {
    "state": "done",
@@ -26,10 +26,10 @@
    "finished": "2027-01-01T13:55:59Z"
   },
   "trader": {
-   "state": "done",
-   "message": "1 buys and 0 sales booked",
-   "started": "2026-12-31T13:55:27Z",
-   "finished": "2026-12-31T13:55:29Z"
+   "state": "working",
+   "message": "Booking fills for 1 session(s)",
+   "started": "2027-01-01T13:56:01Z",
+   "finished": null
   },
   "risk": {
    "state": "done",
@@ -686,6 +686,12 @@
    "agent": "signals",
    "event": "done",
    "message": "4 strong highs, 25 pullbacks, 0 retests on 2027-01-01"
+  },
+  {
+   "t": "2027-01-01T13:56:01Z",
+   "agent": "trader",
+   "event": "start",
+   "message": "Booking fills for 1 session(s)"
   }
  ]
 }
