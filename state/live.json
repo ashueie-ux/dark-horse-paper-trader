@@ -1,0 +1,124 @@
+{
+ "time": "2027-01-01 09:42",
+ "prices": {
+  "SHREEJISPG": {
+   "open": 651.7,
+   "ltp": 651.7,
+   "prev_close": 685.95,
+   "source": "NSE"
+  },
+  "LENSKART": {
+   "open": 717.7,
+   "ltp": 715.05,
+   "prev_close": 721.0,
+   "source": "NSE"
+  },
+  "CYIENT": {
+   "open": 1429.5,
+   "ltp": 1413.3,
+   "prev_close": 1433.9,
+   "source": "NSE"
+  },
+  "BANKBARODA": {
+   "open": 287.0,
+   "ltp": 287.7,
+   "prev_close": 289.55,
+   "source": "NSE"
+  },
+  "GRASIM": {
+   "open": 3132.3,
+   "ltp": 3112.2,
+   "prev_close": 3120.2,
+   "source": "NSE"
+  },
+  "LUMAXTECH": {
+   "open": 2875.0,
+   "ltp": 2844.2,
+   "prev_close": 2879.9,
+   "source": "NSE"
+  },
+  "AEGISLOG": {
+   "open": 1634.4,
+   "ltp": 1660.8,
+   "prev_close": 1660.6,
+   "source": "NSE"
+  },
+  "GLENMARK": {
+   "open": 3355.0,
+   "ltp": 3330.7,
+   "prev_close": 3361.3,
+   "source": "NSE"
+  },
+  "CRAFTSMAN": {
+   "open": 13952.0,
+   "ltp": 14043.0,
+   "prev_close": 14001.0,
+   "source": "NSE"
+  },
+  "AETHER": {
+   "open": 2102.0,
+   "ltp": 2143.9,
+   "prev_close": 2109.7,
+   "source": "Yahoo"
+  },
+  "ANANDRATHI": {
+   "open": 2471.89990234375,
+   "ltp": 2450.8,
+   "prev_close": 2490.0,
+   "source": "Yahoo"
+  },
+  "BELRISE": {
+   "open": 280.6000061035156,
+   "ltp": 277.35,
+   "prev_close": 280.18,
+   "source": "Yahoo"
+  },
+  "COFORGE": {
+   "open": 2270.0,
+   "ltp": 2269.0,
+   "prev_close": 2290.0,
+   "source": "Yahoo"
+  },
+  "DIACABS": {
+   "open": 382.0,
+   "ltp": 378.15,
+   "prev_close": 386.2,
+   "source": "Yahoo"
+  },
+  "INDHOTEL": {
+   "open": 923.9500122070312,
+   "ltp": 919.8,
+   "prev_close": 925.3,
+   "source": "Yahoo"
+  },
+  "KOTAKBANK": {
+   "open": 515.0,
+   "ltp": 516.75,
+   "prev_close": 521.7,
+   "source": "Yahoo"
+  },
+  "POLYMED": {
+   "open": 1934.9000244140625,
+   "ltp": 1928.9,
+   "prev_close": 1935.5,
+   "source": "Yahoo"
+  },
+  "TIMETECHNO": {
+   "open": 205.8000030517578,
+   "ltp": 203.0,
+   "prev_close": 202.47,
+   "source": "Yahoo"
+  },
+  "TITAN": {
+   "open": 4730.0,
+   "ltp": 4736.9,
+   "prev_close": 4721.0,
+   "source": "Yahoo"
+  }
+ },
+ "value": {
+  "T": 984297.72,
+  "N": 994250.68
+ },
+ "missing": []
+}
