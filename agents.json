@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:56:05Z",
+ "updated": "2027-01-01T13:56:07Z",
  "agents": {
   "data": {
    "state": "done",
@@ -32,10 +32,10 @@
    "finished": "2027-01-01T13:56:03Z"
   },
   "risk": {
-   "state": "working",
-   "message": "Checking limits",
+   "state": "done",
+   "message": "0 warnings. Buying is on",
    "started": "2027-01-01T13:56:05Z",
-   "finished": null
+   "finished": "2027-01-01T13:56:07Z"
   },
   "planner": {
    "state": "done",
@@ -704,6 +704,12 @@
    "agent": "risk",
    "event": "start",
    "message": "Checking limits"
+  },
+  {
+   "t": "2027-01-01T13:56:07Z",
+   "agent": "risk",
+   "event": "done",
+   "message": "0 warnings. Buying is on"
   }
  ]
 }
