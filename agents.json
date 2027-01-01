@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:56:14Z",
+ "updated": "2027-01-01T13:56:38Z",
  "agents": {
   "data": {
    "state": "done",
@@ -44,10 +44,10 @@
    "finished": "2027-01-01T13:56:10Z"
   },
   "news": {
-   "state": "working",
-   "message": "Reading news on 2 planned buys",
+   "state": "done",
+   "message": "2 checked, 1 flagged",
    "started": "2027-01-01T13:56:14Z",
-   "finished": null
+   "finished": "2027-01-01T13:56:38Z"
   },
   "reporter": {
    "state": "done",
@@ -728,6 +728,12 @@
    "agent": "news",
    "event": "start",
    "message": "Reading news on 2 planned buys"
+  },
+  {
+   "t": "2027-01-01T13:56:38Z",
+   "agent": "news",
+   "event": "done",
+   "message": "2 checked, 1 flagged"
   }
  ]
 }
