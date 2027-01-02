@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:56:43Z",
+ "updated": "2027-01-02T05:38:04Z",
  "agents": {
   "data": {
    "state": "done",
@@ -60,6 +60,12 @@
    "message": "19 of 19 prices, 13 of 21 orders opened within 1% of the last close. SHREEJISPG opened 5% lower",
    "started": "2027-01-01T09:12:08Z",
    "finished": "2027-01-01T09:12:59Z"
+  },
+  "auditor": {
+   "state": "working",
+   "message": "Rebuilding the ledger from raw prices",
+   "started": "2027-01-02T05:38:04Z",
+   "finished": null
   }
  },
  "log": [
@@ -746,6 +752,12 @@
    "agent": "reporter",
    "event": "done",
    "message": "Dashboard updated, email ready: 2 buys, 0 sales"
+  },
+  {
+   "t": "2027-01-02T05:38:04Z",
+   "agent": "auditor",
+   "event": "start",
+   "message": "Rebuilding the ledger from raw prices"
   }
  ]
 }
