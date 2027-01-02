@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T05:38:04Z",
+ "updated": "2027-01-02T05:38:14Z",
  "agents": {
   "data": {
-   "state": "done",
-   "message": "2,654 stocks priced for 2027-01-01, 1,014 sessions of history",
-   "started": "2027-01-01T13:53:54Z",
-   "finished": "2027-01-01T13:54:55Z"
+   "state": "working",
+   "message": "Downloading NSE price files",
+   "started": "2027-01-02T05:38:14Z",
+   "finished": null
   },
   "actions": {
    "state": "done",
@@ -758,6 +758,12 @@
    "agent": "auditor",
    "event": "start",
    "message": "Rebuilding the ledger from raw prices"
+  },
+  {
+   "t": "2027-01-02T05:38:14Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
   }
  ]
 }
